@@ -1,0 +1,598 @@
+:root{
+    --first-color: rgb(128, 0, 0);
+    --second-color: rgb(235, 236, 236);
+    --third-color: white;
+    --fourth-color: black;
+    --font-sone: 20px;
+    --font-weight: 100;
+    --button-padding: 10px 20px;
+    --margin-design: auto;
+}
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 1px solid var(--second-color);
+    padding: 10px;
+    font-weight: var(--font-weight);
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+h1:hover{
+text-decoration: underline;
+}
+.subnav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    /* margin-left: -900px; */
+    font-size: var(--font-sone);
+}
+.subnav2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* margin-right: -400px; */
+}
+a{
+    text-decoration: none;
+    color: var(--fourth-color);
+}
+.btn1{
+    border: 2px solid var(--second-color);
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: var(--font-sone);
+}
+.section1{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-top: 400px;
+    margin-left: 100px;
+    gap: 20px;
+}
+.box1{
+    background-image: url(microwavePin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.box2{
+    background-image: url(iPhoneLogoPin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.box3{
+    background-image: url(SamsungPin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.box4{
+    background-image: url(ArtemisLaunch.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.box5{
+    background-image: url(BatteryCase.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.item1{
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+.item2{
+    grid-column: 3/4;
+    grid-row: 1/2;
+}
+.item3{
+    grid-column: 4/5;
+    grid-row: 1/2;
+}
+.item4{
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+.item5{
+    grid-column: 4/5;
+    grid-row: 2/3;
+}
+.sct{
+    display: grid;
+    grid-template-columns: 4fr;
+    margin-left: 100px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    gap: 10px;
+}
+.sect1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.sect2{
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+.sect3{
+    grid-column: 3/4;
+    grid-row: 1/2;
+}
+.sect4{
+    grid-column: 4/5;
+    grid-row: 1/2;
+}
+.image1{
+    border-radius: 10px;
+}
+.image2{
+    border-radius: 10px;
+}
+.image3{
+    border-radius: 10px;
+}
+.image4{
+    border-radius: 10px;
+}
+.h22{
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.section4{
+    margin-left: 100px;
+    display: grid;
+    grid-template-columns: 5fr 5fr;
+    gap: 50px;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.image6{
+    border-radius: 10px;
+    grid-column: 1/2;
+}
+.image7{
+    border-radius: 10px;
+}
+.image8{
+    border-radius: 10px;
+}
+.image9{
+    border-radius: 10px;
+}
+.image10{
+    border-radius: 10px;
+}
+.lastmain{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+.guides{
+    text-decoration: underline;
+    margin-top: 100px;
+}
+.sct2{
+    margin-left: 100px;
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.section7{
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 20px;
+    margin: auto;
+    width: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.placeE{
+background-color: rgb(235, 236, 236);
+border: none;
+padding: 15px;
+border-radius: 10px;
+width: 300px;
+    font-size: 17px;
+}
+.btn2{
+
+    border: none;
+    border-radius: 50px;
+    background-color: rgb(154, 81, 181);
+    color: white;
+    padding: 15px;
+    width: 330px;
+    font-size: 17px;
+}
+.bitt{
+    display: flex;
+    flex-direction: column;
+}
+.plan{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.sp1{
+    font-weight: bold;
+}
+.sp2{
+    text-decoration: underline;
+}
+.sp3{
+    text-decoration: underline;
+}
+footer{
+    margin-left: 100px;
+}
+h4{
+    color: rgb(154, 81, 181);
+    font-size: 12px;
+    font-weight: lighter;
+    margin-bottom: 50px;
+}
+.material-icons{
+    color: rgb(50, 50, 50);
+    padding: 10px;
+}
+.copyR{
+    margin-bottom: 30px;
+}
+.subfooter{
+    display: flex;
+    gap: 80px;
+    font-weight: lighter;
+    color: rgb(50, 50, 50);
+}
+.botmfooter{
+    color: gray;
+}
+.coverfooter{
+    display: flex;
+    gap: 300px;
+}
+
+
+
+
+
+
+
+
+
+hr{
+    width: 90%;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* @media(max-width: 480px) {
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+}
+nav{
+    padding: 10px;
+    background-color: white;
+    box-shadow: 2px 3px 2px gray;
+    position: sticky;
+    top: 0;
+}
+a{
+    text-decoration: none;
+    color: var(--fourth-color);
+}
+.subnav{
+    margin-bottom: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 10px;
+}
+.hd1{
+    font-size: 25px;
+    text-align: center;
+}
+.btn1{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin: 5px;
+    border: 2px solid var(--second-color);
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+}
+.section1{
+    margin: 20px;
+}
+.box{
+
+}
+.box1{
+    background-image: url(microwavePin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    height: 300px;
+}
+.box2{
+    margin-top: 50px;
+    background-image: url(iPhoneLogoPin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    height: 300px;
+}
+.box3{
+    margin-top: 50px;
+    background-image: url(SamsungPin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    height: 300px;
+}
+.box4{
+    margin-top: 50px;
+    background-image: url(ArtemisLaunch.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    height: 300px;
+}
+.box5{
+    margin-top: 50px;
+    background-image: url(BatteryCase.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    height: 300px;
+}
+.section2{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.sct{
+    margin-top: 100px;
+}
+.sct2{
+    margin-top: 30px;
+}
+.sect{
+    margin-top: 0px;
+}
+.image1{
+    background-image: url(SonyAirPod.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+
+}
+.sect1{
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+.sect2{
+    grid-column: 2/3;
+    grid-row: 1/3;
+}
+.image2{
+    background-image: url(WeatherUI.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.section3{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.image3{
+    background-image: url(SnowPixelGame.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.sect3{
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+.sect4{
+    grid-column: 2/3;
+    grid-row: 1/3;
+}
+.image4{
+    background-image: url(AmazonAI.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.h22{
+    margin-left: 20px;
+    font-weight: bold;
+}
+.section4{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(5fr,5fr);
+    gap: 10px;
+}
+.image6{
+    background-image: url(lamborghinii.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    grid-column: 1/2;
+}
+.klas{
+    grid-column: 2/3;
+}
+.image7{
+    background-image: url(NeonGenesis\ vangelion.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.image8{
+    background-image: url(WindowsLaptop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.image9{
+    background-image: url(RediPhone.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.image10{
+    background-image: url(TradingVibes.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+.section5{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.section6{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.lastmain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.guides{
+    text-decoration: underline;
+}
+footer{
+    margin: 40px;
+}
+.hd2{
+    font-weight: 100;
+}
+h4{
+    color: rebeccapurple;
+}
+.subfooter{
+    display: grid;
+    grid-template-columns: 3fr, 3fr;
+}
+.foot1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.foot2{
+    grid-column: 2/3;
+}
+.foot4{
+    margin-top: 45px;
+}
+.foot6{
+    margin-top: 45px;
+}
+.section7{
+    margin: auto;
+    margin-top: 150px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+}
+.checkb{
+    color: rgb(154, 88, 181);
+    border: 1px solid rgb(154, 88, 181);
+}
+.plan{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.sp1{
+    font-weight: bold;
+}
+.placeE{
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 9px;
+    width: 300px;
+    font-size: 17px;
+}
+.btn2{
+    background-color: rgb(154, 88, 181);
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    width: 330px;
+    border: none;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+.sp2{
+    text-decoration: underline;
+}
+.sp3{
+    text-decoration: underline;
+}
+hr{
+    color: gray;
+    margin: 10px;
+}
+
+} */
